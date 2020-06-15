@@ -1,3 +1,3 @@
 Welcome to the pullsync wiki!
 
-[Log Locations]
+[[Log Locations]]
